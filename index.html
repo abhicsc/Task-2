@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>task-2</title>
+</head>
+<body>
+  <h1>Welcome to Laundary Wallah / Laundary Mart</h1>
+  <p>A self-service laundry, coin laundry, or coin wash, is a facility where clothes and some household textiles are washed and dried without much personalized. <br> They are known in the United Kingdom as launderettes or laundrettes, and in the United States, Canada, Australia and New Zealand as laundromats. <br> In Texas and other parts of the south central United States, the term washateria is still used by some older speakers.</p>
+
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdIa7mdwkwDvYvYQYL8N44n5goeXkwMFUsdg&s" alt="">
+
+  <h1>Our Service</h1>
+  <ul>
+    <li>Wash & Fold</li>
+    <li>Wash & Iron</li>
+    <li>Dry Cleaning</li>
+    <li>Pickup & Delivery</li>
+  </ul>
+
+  <h1>Price List</h1>
+  <table border="1">
+    <tr>
+      <th>Service</th>
+      <th>Price</th>
+    </tr>
+    <tr>
+      <td>Wash & Fold</td>
+      <td>$1.50 per pound</td>
+    </tr>
+    <tr>
+      <td>Wash & Iron</td>
+      <td>$2.00 per pound</td>
+    </tr>
+    <tr>
+      <td>Dry Cleaning</td>
+      <td>$5.00 per item</td>
+    </tr>
+    <tr>
+      <td>Pickup & Delivery</td>
+      <td>$10.00 flat fee</td>
+    </tr>
+  </table>
+
+  <h1>Book Now</h1>
+  <form action="/submit-booking" method="post">
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="service">Select Service:</label><br>
+    <select id="service" name="service" required>
+      <option value="">--Please choose an option--</option>
+      <option value="wash_fold">Wash & Fold</option>
+      <option value="wash_iron">Wash & Iron</option>
+      <option value="dry_cleaning">Dry Cleaning</option>
+      <option value="pickup_delivery">Pickup & Delivery</option>
+    </select><br><br>
+
+    <input type="submit" value="Book Now">
+  </form>
+
+ <p>Contact us at: info@laundrymart.com</p>
+
+
+</body>
+</html>
